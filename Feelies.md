@@ -7,7 +7,7 @@ Indicator lights. May present in one of four configurations:
 - A single light, controlled by bit 0. Ideally green.
 - Two lights, controlled by bits 0 and 1, respectively green and red (power and error).
 - A full array of 32 minicomputer-esque [blinkenlights](https://upload.wikimedia.org/wikipedia/commons/f/fa/DEC_PDP-8%2C_Stuttgart%2C_cropped.jpg).
-- The full array of 32 blinkenlights *and* the pair of red/green lights; if any of bits 2-31 are set, the blinkenlights are used, and if none of bits 2-31 are set, 0 and 1 control the red/green lights instead.
+- The full array of 32 blinkenlights *and* the pair of green/red lights; if any of bits 2-31 are set, the blinkenlights are used, and if none of bits 2-31 are set, 0 and 1 control the green/red lights instead.
 
 If blinkenlights are present, they may be shown in one row, two rows, or four rows. If we designate the blinkenlights 0 (least significant bit) through 9 then A through V (most significant bit):
 
